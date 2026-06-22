@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PawPill for iOS – Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --ink: #2b2b2b;
+      --muted: #6b6b6b;
+      --sage: #6f8f6f;
+      --sage-dark: #4f6f4f;
+      --line: #e7e5df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    header .logo {
+      font-size: 40px;
+      margin-bottom: 8px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      color: var(--sage-dark);
+      letter-spacing: -0.3px;
+    }
+    header .sub {
+      margin-top: 4px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+    header .updated {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px 30px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    h2 {
+      font-size: 20px;
+      color: var(--sage-dark);
+      margin-top: 32px;
+      margin-bottom: 8px;
+    }
+    h2:first-of-type { margin-top: 0; }
+    p { margin: 10px 0; }
+    ul { margin: 10px 0; padding-left: 22px; }
+    li { margin: 6px 0; }
+    .pill {
+      display: inline-block;
+      background: rgba(111,143,111,0.12);
+      color: var(--sage-dark);
+      border-radius: 999px;
+      padding: 2px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .highlight {
+      background: rgba(111,143,111,0.10);
+      border-left: 4px solid var(--sage);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 18px 0;
+      font-weight: 500;
+    }
+    a { color: var(--sage-dark); }
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    code {
+      background: #f0efe9;
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">🐾</div>
+      <h1>PawPill for iOS</h1>
+      <div class="sub">Privacy Policy</div>
+      <div class="updated">Last updated: June 22, 2026</div>
+    </header>
+
+    <div class="card">
+      <h2>1. Overview</h2>
+      <p>
+        PawPill ("the App") is a pet medication tracker for iPhone built with privacy as a
+        core principle. <strong>We collect zero personal data. We have no servers. Nothing
+        ever leaves your device.</strong> This Privacy Policy explains exactly what the App
+        does and does not do with your information on iOS.
+      </p>
+      <div class="highlight">
+        PawPill works entirely offline. The App contains no analytics, no advertising, no
+        accounts, and makes no network connections to transmit your data.
+      </div>
+
+      <h2>2. Information We Collect — Nothing</h2>
+      <p>PawPill does <strong>not</strong> collect, transmit, or share any personal information. Specifically:</p>
+      <ul>
+        <li>No account or sign-up is required.</li>
+        <li>No names, email addresses, or contact details are collected by us.</li>
+        <li>No pet health data is sent to any server or third party.</li>
+        <li>No usage analytics or crash reporting is sent off-device.</li>
+        <li>No advertising identifiers (IDFA) are used.</li>
+        <li>No location data is collected.</li>
+        <li>No third-party SDKs that track you are integrated.</li>
+      </ul>
+
+      <h2>3. Data Stored on Your Device</h2>
+      <p>
+        All data you enter in PawPill (pet profiles, medication courses, dose logs, and
+        progress notes) is stored <strong>only on your device</strong> using Apple's
+        on-device database technology (SwiftData, backed by SQLite). This data:
+      </p>
+      <ul>
+        <li>Never leaves your device through the App.</li>
+        <li>Is stored in the App's private storage container, accessible only by PawPill.</li>
+        <li>Is encrypted at rest using iOS Data Protection while your device is locked.</li>
+        <li>Is not synced to iCloud or any cloud service by the App.</li>
+      </ul>
+      <p>
+        App preferences (such as your name, app-lock setting, and game settings) are stored
+        locally in the standard iOS preferences store (<code>UserDefaults</code>). Photos you
+        attach are saved to the App's private file storage — never to your Photo Library.
+      </p>
+
+      <h2>4. Camera Permission</h2>
+      <p>
+        The App requests access to your camera solely for optional features — scanning a
+        prescription label to auto-fill medication details, and adding photos to your pet's
+        progress notes. Images captured for the scanning feature are processed entirely
+        on-device using Apple's <strong>Vision</strong> framework and are
+        <strong>never uploaded</strong>.
+      </p>
+
+      <h2>5. Photo Library Permission</h2>
+      <p>
+        The App requests access to your photo library only when you choose to attach an
+        existing photo to a prescription scan or a progress note. Selected photos are copied
+        into the App's private storage and are never transmitted off your device.
+      </p>
+
+      <h2>6. Face ID / Touch ID Permission</h2>
+      <p>
+        The App offers an optional app lock that uses Face ID or Touch ID so that only you can
+        open the App and view your pet's health data. Biometric authentication is handled
+        entirely by iOS — PawPill never receives, sees, or stores your biometric data. Only a
+        simple success/failure result is returned to the App.
+      </p>
+
+      <h2>7. Notification Permission</h2>
+      <p>
+        The App requests permission to send notifications in order to deliver medication dose
+        reminders. Notifications are generated entirely on-device based on the schedules you
+        set, using local notifications. No notification content is transmitted to any external
+        service.
+      </p>
+
+      <h2>8. Background App Refresh</h2>
+      <p>
+        The App uses background processing (via iOS's Background Task scheduler) only to
+        re-schedule your local dose reminders so they continue to fire at the correct times.
+        This runs entirely on-device and involves no data collection or network activity.
+      </p>
+
+      <h2>9. Backup &amp; Export</h2>
+      <p>
+        PawPill includes an optional, user-initiated export feature that bundles your data
+        into a single file so you can save it or transfer it yourself (for example, via the
+        iOS share sheet). This file is created only when you choose to export, and you control
+        where it goes. PawPill does not automatically upload or share it.
+      </p>
+      <p>
+        If you have enabled encrypted device backups (iCloud Backup or a computer backup) in
+        your iOS settings, App data may be included in those backups under your own Apple
+        account and settings. This is governed by Apple's standard device backup behavior and
+        your device configuration, not by PawPill.
+      </p>
+
+      <h2>10. Data Retention</h2>
+      <p>
+        All data stored by PawPill remains on your device for as long as the App is installed.
+        <strong>We do not retain any data on external servers because no data is ever sent to
+        us.</strong> Data persists until you delete it within the App or uninstall the App.
+      </p>
+
+      <h2>11. Data Deletion</h2>
+      <p>You can delete your data at any time:</p>
+      <ul>
+        <li><strong>Delete individual records</strong> — remove pets, medications, courses, dose logs, or notes within the App.</li>
+        <li><strong>Uninstall the App</strong> — deleting PawPill from your device (touch and hold the app icon → Remove App → Delete App) permanently removes all App data stored on your device.</li>
+      </ul>
+      <p>
+        Since we hold no data on external servers, there is nothing for us to delete on our end.
+      </p>
+
+      <h2>12. Third-Party Services</h2>
+      <p>
+        PawPill uses only Apple's on-device frameworks for its features:
+      </p>
+      <ul>
+        <li><strong>Apple Vision (Text Recognition)</strong> — runs entirely on-device for the prescription scanning feature. No data is sent to Apple as a result of using this feature.</li>
+      </ul>
+      <p>No analytics tools, advertising networks, or data-collecting third-party SDKs are integrated.</p>
+
+      <h2>13. Children's Privacy</h2>
+      <p>
+        PawPill is not directed at children under 13. We do not knowingly collect any
+        information from children. Since no data is collected from any user, this is inherently
+        satisfied.
+      </p>
+
+      <h2>14. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy, the new version will be posted at this URL with a
+        revised "Last updated" date. Continued use of the App after any changes constitutes
+        acceptance of the updated policy.
+      </p>
+
+      <h2>15. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:support@fuzionatic.ai">support@fuzionatic.ai</a>
+      </p>
+    </div>
+
+    <footer>
+      © 2026 PawPill. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
